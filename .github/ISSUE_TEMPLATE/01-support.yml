@@ -1,0 +1,41 @@
+name: Setup help or bug report
+description: Get help with either Office Bloom edition.
+title: "[Support]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not attach paid artwork, full packages, receipts, account details or other private information."
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - Office Bloom Icons (paid)
+        - Office Bloom Icons Starter (free)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Pack version and color
+      placeholder: "For example: 0.5.2, Sage Green"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Stream Deck version, operating system and device model
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the icon name, static or animated version, steps to reproduce, and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Optional screenshot or additional details
+      description: Crop screenshots and remove private information. Do not attach paid icon files.
